@@ -61,6 +61,10 @@ CDC Behavioral Risk Factor Surveillance System (BRFSS) 2015, five-state file.
 pip install pandas numpy scipy matplotlib seaborn statsmodels scikit-learn jupyter
 ```
 
+## Conclusion
+
+Diabetes is more common in Alabama, but most of that gap is explained by differences in age, income and especially health (blood pressure, BMI and self-rated health). Once these are accounted for, the Alabama effect is small and no longer statistically significant, although a small remaining difference cannot be ruled out. The main risk factors work almost the same way in both states, so the same health measures matter in each. A simple model using 9 predictors identify most people with diabetes (AUC about 0.82), which makes it useful for screening, not diagnosis. Because the data are a self-reported, one-year snapshot, these results show associations, not cause and effect
+
 ## Limitations
 
 - BRFSS is a single snapshot, so results show associations, not cause and effect.
