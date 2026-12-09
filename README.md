@@ -16,7 +16,7 @@ End-to-end analysis of diagnosed diabetes using **13,894** adult respondents fro
 
 ## Key Findings
 
-- The Alabama odds ratio falls from **1.83 to 1.10** once age, sex, income, health and lifestyle are accounted for, so most of the gap is explained.
+- The Alabama odds ratio falls from **1.83 to 1.11** once age, sex, income, health and lifestyle are accounted for, so most of the gap is explained.
 - High blood pressure (OR 2.29), general health (1.68 per step), age (1.21 per 5 years) and BMI (1.07 per point) are the strongest risk factors.
 - These risk factors work almost identically in both states. Only general health differs (stronger in California).
 - With survey weights the gap shrinks from 7.1 to about 3.2 points (13.90% vs 10.72%).
@@ -27,7 +27,7 @@ End-to-end analysis of diagnosed diabetes using **13,894** adult respondents fro
 
 ```
 diabetes-project/
-├── Diabetes_project.ipynb
+├── Healthcareproject.ipynb
 └── README.md
 ```
 
